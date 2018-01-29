@@ -1,6 +1,6 @@
 * Windows
   * [Windows Web Servers](https://github.com/PimmyTrousers/Cooking-Recipes/wiki/Windows-Web-Servers)
-  * Windows Registry
+  * [Windows Registry](https://github.com/PimmyTrousers/Cooking-Recipes/wiki/Windows-Registry)
   * Windows Patching
   * Powershell/AD
   * OS Hardening
