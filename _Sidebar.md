@@ -1,0 +1,19 @@
+* Windows
+  * Windows Web Servers
+  * Windows Registry
+  * Windows Patching
+  * Powershell/AD
+  * OS Hardening
+  * Windows Forensics
+  * Sysinternals Tools
+  * Windows GPOs
+  * Windows AppLocker
+  * Windows Vulnerabilities
+* Linux 
+  * Linux ClamAV
+  * Linux Tools
+  * Linux Patching 
+  * Linux Apache Hardening
+* Competition
+  * Winning the Competition
+  * What is the Competition
