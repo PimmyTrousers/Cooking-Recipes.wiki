@@ -3,7 +3,7 @@
   * [Windows Registry](https://github.com/PimmyTrousers/Cooking-Recipes/wiki/Windows-Registry)
   * [Windows Patching](https://github.com/PimmyTrousers/Cooking-Recipes/wiki/Windows-Patching)
   * [Powershell/AD](https://github.com/PimmyTrousers/Cooking-Recipes/wiki/Windows-Powershell)
-  * OS Hardening
+  * [OS Hardening](https://github.com/PimmyTrousers/Cooking-Recipes/wiki/OS-Hardening)
   * Windows Forensics
   * Sysinternals Tools
   * Windows GPOs
