@@ -7,7 +7,7 @@
   * [Windows Forensics](https://github.com/PimmyTrousers/Cooking-Recipes/wiki/Windows-Forensics)
   * [Sysinternals Tools](https://github.com/PimmyTrousers/Cooking-Recipes/wiki/Sysinternals-Tools)
   * [Windows GPOs](https://github.com/PimmyTrousers/Cooking-Recipes/wiki/Group-Policy-Objects)
-  * Windows AppLocker
+  * [Windows AppLocker](https://github.com/PimmyTrousers/Cooking-Recipes/wiki/AppLocker)
   * Windows Vulnerabilities
 * Linux 
   * Linux ClamAV
