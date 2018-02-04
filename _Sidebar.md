@@ -8,7 +8,7 @@
   * [Sysinternals Tools](https://github.com/PimmyTrousers/Cooking-Recipes/wiki/Sysinternals-Tools)
   * [Windows GPOs](https://github.com/PimmyTrousers/Cooking-Recipes/wiki/Group-Policy-Objects)
   * [Windows AppLocker](https://github.com/PimmyTrousers/Cooking-Recipes/wiki/AppLocker)
-  * Windows Vulnerabilities
+  * [Windows Vulnerabilities](https://github.com/PimmyTrousers/Cooking-Recipes/wiki/Windows-Vulnerabilities)
 * Linux 
   * Linux ClamAV
   * Linux Tools
